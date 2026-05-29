@@ -18,8 +18,8 @@ export function Hero() {
       </div>
       <Image
         className={styles.image}
-        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
-        alt="Laptop showing code on a developer desk"
+        src="/portfolioimg.png"
+        alt="Portfolio owner portrait"
         width={900}
         height={1125}
         priority

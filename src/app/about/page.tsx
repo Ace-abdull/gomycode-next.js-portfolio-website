@@ -7,8 +7,8 @@ export default function AboutPage() {
       <section className={`${styles.section} ${styles.split}`}>
         <Image
           className={styles.portrait}
-          src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80"
-          alt="Portrait of a smiling professional"
+          src="/portfolioimg.png"
+          alt="Portfolio owner portrait"
           width={900}
           height={900}
         />
