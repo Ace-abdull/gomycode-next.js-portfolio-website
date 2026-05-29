@@ -1,0 +1,44 @@
+.card {
+  background: #ffffff;
+  border: 1px solid #d9e2e7;
+  display: grid;
+  overflow: hidden;
+}
+
+.image {
+  aspect-ratio: 16 / 10;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+
+.content {
+  display: grid;
+  gap: 14px;
+  padding: 22px;
+}
+
+.content h2 {
+  color: #102b34;
+  font-size: 1.35rem;
+}
+
+.content p {
+  color: #536b73;
+  line-height: 1.65;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+}
+
+.tags li {
+  background: #edf4f2;
+  color: #21434d;
+  font-size: 0.82rem;
+  font-weight: 800;
+  padding: 7px 10px;
+}
